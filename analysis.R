@@ -19,7 +19,7 @@ dir.create("output", showWarnings = FALSE)
 # ---- 1. Load data -----------------------------------------------------------
 # data/design1_data.csv is the long (tidy) version of the Excel sheet:
 # one row per launch with run, projectile, tension, stop, hook, arm, trial, distance
-dat <- read.csv("data/design1_data.csv", stringsAsFactors = FALSE)
+dat <- read.csv("data.csv", stringsAsFactors = FALSE)
 
 # OPTIONAL: rebuild the tidy CSV straight from the wide Excel sheet
 # (needs the readxl package; leave commented out if you just use the CSV)
