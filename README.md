@@ -77,3 +77,4 @@ Error vs 55 in	 -25
 •	Hook position and arm angle were fixed, so their effects are unknown. Conclusions hold only at hook 1 and arm 4.
 •	Unequal variance across cells may weaken the equal-variance assumption behind the ANOVA.
 
+**VIDEO LINK: https://usarmywestpoint-my.sharepoint.com/:v:/r/personal/daniel_qiu_westpoint_edu/Documents/Videos/Clipchamp/Video%20Project%201/Exports/Video%20Project%201.mp4?d=wed4f7d421b984f60a9dbf009760ef2bf&csf=1&web=1&e=Dqahfc**
